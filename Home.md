@@ -8,3 +8,4 @@ Here are some questions and answer discussions from the original CodePlex site:
 
 [Tracing Multiple BizTalk Servers](https://github.com/tfabraham/BizTalkCATIFController/wiki/Tracing-Multiple-BizTalk-Servers)
 
+[Will DebugView Hinder Performance](https://github.com/tfabraham/BizTalkCATIFController/wiki/Will-DebugView-Hinder-Performance)
