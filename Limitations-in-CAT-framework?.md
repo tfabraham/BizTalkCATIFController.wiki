@@ -1,5 +1,3 @@
-# Limitations in CAT framework?
-
 I hear for developers, there are certain limitation on this framework.
 
 1. Tracing/logging works only for if start button is clicked on the GUI. it doesn't give option of enabling logging for certain set of interval based on a configurable value.
